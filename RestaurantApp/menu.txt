@@ -1,0 +1,4 @@
+MenuItem[name=Pizza, price=12.5, category=VEG]
+MenuItem[name=Burger, price=10.0, category=NON_VEG]
+MenuItem[name=Pasta, price=8.0, category=VEG]
+MenuItem[name=Chicken Wings, price=15.0, category=NON_VEG]
